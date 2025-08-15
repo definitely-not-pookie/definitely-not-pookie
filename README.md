@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**definitely-not-pookie/definitely-not-pookie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  
+  | Show | Group | Role | Status |
+  | --- | --- | --- | --- |
+  | Overlord S4 | LostYears | TS | Completed |
+  | Utawarerumono - Futari no Hakuoro | DameDesuYo | TM | Stalled/Dropped |
+  | Frieren S1 | 9volt | TM | Completed |
+  | Urusei Yatsura S1 | Pizza | TM | Completed |
+  | Urusei Yatsura S2 | Pizza | TM | Stalled/Dropped |
+  | Jigokuraku | Vodes/Nirvana | TM | Completed |
+  | Goblin Slayer S2 | Chihiro | TM | Completed |
+  | Kono Subarashii Sekai ni Bakuen wo! | Chihro | TM | Completed |
+  | Undead Girl Murder Farce | Chihiro | TM | Completed |
+  | Kubo-san wa Mob wo Yurusanai | NovaWorks | TM | Completed |
+  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
